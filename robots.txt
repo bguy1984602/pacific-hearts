@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pacificheartsdating.com/sitemap.xml
