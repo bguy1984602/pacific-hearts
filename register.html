@@ -14,6 +14,15 @@
 <a href="register.html?mode=signin">Back to sign in</a>
 </section>
 <section class="card hidden" id="memberBox"><h2>Your member profile</h2><p id="who"></p><button id="signout">Sign out</button> <a href="messages.html">Messages</a> · <a href="membership.html">Membership</a>
+<div><button type="button" id="inviteFriend">Invite a friend</button></div>
+<dialog id="inviteDialog" class="member-dialog" aria-labelledby="inviteHeading">
+<h2 id="inviteHeading">Invite a friend</h2>
+<p>Invite someone to Pacific Hearts. You choose where to share; nothing is sent automatically.</p>
+<label for="inviteMessage">Your message</label><textarea id="inviteMessage" maxlength="500">Join me on Pacific Hearts — a free dating community for adults in the Philippines and the United States.</textarea>
+<label for="inviteLink">Public homepage link</label><input id="inviteLink" type="url" value="https://pacificheartsdating.com/" readonly>
+<button type="button" id="shareInvite">Share</button><button type="button" id="copyInviteLink">Copy link</button><button type="button" id="closeInvite">Close</button>
+<p id="inviteStatus" role="status" aria-live="polite"></p>
+</dialog>
 <form id="profileForm"><div class="two"><label>Display name<input name="display_name" maxlength="60" required></label><label>Age (18+)<input name="age" type="number" min="18" max="120" required></label>
 <label>Country<select name="country"><option>Philippines</option><option>United States</option></select></label><label>City<input name="city" maxlength="80"></label>
 <label>Children<select name="has_children"><option value="">Prefer not to say</option><option value="false">No</option><option value="true">Yes</option></select></label><label>Relationship goal<select name="relationship_goal"><option>Long-term relationship</option><option>Marriage</option><option>Friendship</option></select></label></div>
@@ -307,5 +316,5 @@ if (recovering || recoveryLinkFailed) {
 } else {
   refresh();
 }
-</script></body></html>
+</script><script src="invite-friend.js"></script></body></html>
 
